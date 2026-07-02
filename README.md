@@ -94,7 +94,8 @@ Route Table:
 
 Private subnets **do not allow direct inbound traffic from the internet**.
 
-![](./img/project-step-1.png)
+![](<img width="1393" height="752" alt="project-step-1" src="https://github.com/user-attachments/assets/e94e77b0-fcde-4946-9245-6d09030b64da" />
+)
 
 ---
 
